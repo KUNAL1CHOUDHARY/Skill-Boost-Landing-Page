@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #222;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.logo {
+    color: white;
+}
+
+.icon {
+    font-size: 40px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 80%;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.hero-image img {
+    width: 350px;
+    max-width: 100%;
+}
+
+.hero button {
+    padding: 12px 25px;
+    margin-top: 15px;
+    border: none;
+    background: #222;
+    color: white;
+    cursor: pointer;
+}
+
+.features {
+    padding: 60px;
+    text-align: center;
+}
+
+.features-container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+}
+
+.feature-card {
+    width: 30%;
+    background: #f4f4f4;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.pricing {
+    padding: 60px;
+    background: #eef;
+    text-align: center;
+}
+
+.pricing-container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+}
+
+.price-card {
+    width: 30%;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.cta {
+    padding: 50px;
+    background: #4facfe;
+    color: white;
+    text-align: center;
+}
+
+footer {
+    background: #222;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .features-container,
+    .pricing-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .feature-card,
+    .price-card {
+        width: 80%;
+        margin-bottom: 20px;
+    }
+    .navbar {
+        flex-direction: column;
+    }
+}
+
+.cta {
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+}
